@@ -1,0 +1,16 @@
+# Ignore generated and temporary files
+__pycache__/
+*.pyc
+
+# Ignore hidden system files
+.DS_Store
+Thumbs.db
+
+# Ignore large dataset outputs and recordings
+/gdrive_download/outputs/
+/gdrive_download/Recordings/
+
+# Project-specific ignore paths
+/materials/*
+/output/*
+*.docx
